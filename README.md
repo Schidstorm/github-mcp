@@ -1,0 +1,1 @@
+Just a verry verry simple example of an github mcp (stdio) server
